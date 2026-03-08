@@ -18,7 +18,7 @@ aiofiles==22.1.0
 
 # 📦 Telegram & Media Handling
 telegraph==2.2.0
-Pillow==9.4.0
+Pillow>=10.0.0
 qrcode
 
 # 🎥 External Git Repo
